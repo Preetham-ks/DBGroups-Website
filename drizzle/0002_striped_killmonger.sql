@@ -1,0 +1,6 @@
+CREATE TYPE "project_type_category"
+CREATE TABLE "gallery"
+CREATE TABLE "projects"
+CREATE TABLE "services"
+CREATE TABLE "testimonials"
+CREATE TABLE "users"
